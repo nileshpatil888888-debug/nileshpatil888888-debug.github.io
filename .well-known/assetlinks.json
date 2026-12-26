@@ -1,0 +1,9 @@
+
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.nileshpatil888888_debug.twa",
+    "sha256_cert_fingerprints": ["CC:36:3D:B8:12:D1:55:DB:D7:F5:AB:21:14:E3:83:CE:F1:64:7C:99:34:2F:F9:EC:3D:40:79:DD:54:40:85:D9"]
+  }
+}]
